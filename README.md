@@ -75,9 +75,6 @@ olist-ecommerce-sql-analysis/
 ├── dataset/
 │   └── Nine source CSV files
 │
-├── dataset_backup/
-│   └── Preserved copies of the original dataset files
-│
 ├── sql/
 │   ├── 01_database_setup/
 │   ├── 02_data_cleaning/
@@ -90,7 +87,7 @@ olist-ecommerce-sql-analysis/
 │   └── data_dictionary.md
 ├── documentation/
 ├── results/
-│   └── Business analysis CSV exports
+│   └── Business and advanced analysis CSV exports (42 files)
 ├── screenshots/
 │
 ├── .gitignore
@@ -110,7 +107,7 @@ The SQL project contains 64 active SQL scripts organized into five phases.
 | 05 | Advanced Analysis | 30 |
 | **Total** | **Active SQL Scripts** | **64** |
 
-*The SQL directory also contains preserved backup files, which are excluded from the active script count.*
+*The SQL directory also contains one preserved backup script and six additional legacy/alternative Business Analysis scripts. These seven files are excluded from the active script count and have been retained for reference.*
 
 ## Phase Details
 
@@ -231,7 +228,7 @@ This project is designed to investigate questions such as:
 | Component | Status |
 |---|---|
 | Database Setup | Completed |
-| Data Cleaning | 8 Cleaned Views Created |
+| Data Cleaning | 8 Cleaned Views Created and Verified |
 | Analytical Views | 12 Created and Verified |
 | Business Analysis | 12 SQL Scripts Executed and Verified |
 | Business Analysis Results | 12 CSV Files Exported and Uploaded |
@@ -246,7 +243,7 @@ This project is designed to investigate questions such as:
 - All 12 analytical views in Phase 03 were successfully created, individually queried, and confirmed through a final database audit.
 - All 12 business analysis SQL scripts in Phase 04 were executed and their results reviewed.
 - All 12 business analysis result sets were exported as CSV files and uploaded to the GitHub repository.
-- Business analysis results are available in the `results/` directory.
+- Business and advanced analysis results (42 CSV files) are available in the `results/` directory.
 - All 30 advanced analysis SQL scripts were executed, reviewed, and verified. All 30 CSV result files were exported and uploaded to GitHub.
 
 ## Author
