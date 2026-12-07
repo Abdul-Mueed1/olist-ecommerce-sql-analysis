@@ -1,0 +1,1306 @@
+# Olist Brazilian E-Commerce SQL Analysis
+
+## Business Analysis & Advanced Analysis — Results Documentation
+
+
+
+**Project:** Olist Brazilian E-Commerce SQL Analysis  
+
+**Database:** MySQL 8.0  
+
+**Dataset:** Olist Brazilian E-Commerce Public Dataset  
+
+**Analysis Period:** September 2016 – October 2018  
+
+**Currency:** Brazilian Real (R$)  
+
+**Analysis Tools:** MySQL 8.0, SQL, CSV Exports  
+
+
+
+---
+
+
+
+# 1. Executive Summary
+
+
+
+This project analyzes the Olist Brazilian E-Commerce Public Dataset to understand business performance, revenue trends, customer purchasing behavior, product category performance, seller performance, payment methods, and customer value.
+
+
+
+The analysis was performed using MySQL 8.0 and includes database preparation, data cleaning, analytical views, business analysis, and advanced SQL analysis.
+
+
+
+A total of 42 result CSV files were exported:
+
+
+
+- 12 Business Analysis results
+
+- 30 Advanced Analysis results
+
+
+
+The analysis provides insights into revenue generation, customer retention, customer segmentation, payment preferences, geographic performance, and purchasing patterns.
+
+
+
+# 2. Dataset Overview
+
+
+
+The project uses the Olist Brazilian E-Commerce Public Dataset from Kaggle.
+
+
+
+**Dataset source:**  
+
+https://www.kaggle.com/datasets/olistbr/brazilian-ecommerce
+
+
+
+The dataset contains nine source CSV files:
+
+
+
+1. Customers
+
+2. Geolocation
+
+3. Orders
+
+4. Order Items
+
+5. Order Payments
+
+6. Order Reviews
+
+7. Products
+
+8. Sellers
+
+9. Product Category Translation
+
+
+
+# 3. Business Analysis Findings
+
+
+
+## 3.1 Revenue Overview
+
+
+
+- Total payment records: 103,886
+
+- Total orders represented in payment data: 99,440
+
+- Total payment revenue: R$16,008,872.12
+
+- Average payment value per record: R$154.10
+
+- Minimum payment value: R$0.00
+
+- Maximum payment value: R$13,664.08
+
+
+
+**Business Insight:**  
+
+The dataset records approximately R$16 million in payment revenue. Revenue analysis provides a foundation for evaluating business performance and customer purchasing behavior.
+
+
+
+## 3.2 Revenue by Payment Type
+
+
+
+Credit card payments generated the highest revenue:
+
+
+
+- Credit card revenue: R$12,542,084.19
+
+
+
+**Business Insight:**  
+
+Credit cards represent the dominant payment method by revenue, highlighting their importance in the platform's payment ecosystem.
+
+
+
+## 3.3 Monthly Revenue Trends
+
+
+
+- Analysis period: September 2016 to October 2018
+
+- Highest monthly revenue: November 2017
+
+- November 2017 revenue: R$1,194,882.80
+
+
+
+**Business Insight:**  
+
+November 2017 recorded the highest monthly revenue in the analyzed period. Seasonal campaigns and promotional periods may be worth investigating further.
+
+
+
+Note: The final months of the dataset may represent incomplete periods and should not automatically be interpreted as evidence of a business decline.
+
+
+
+## 3.4 Product Category Performance
+
+
+
+Top revenue-generating categories:
+
+
+
+| Product Category | Revenue |
+
+|---|---:|
+
+| beleza_saude | R$1,233,131.72 |
+
+| relogios_presentes | R$1,166,176.98 |
+
+| cama_mesa_banho | R$1,023,434.76 |
+
+
+
+**Business Insight:**  
+
+These three categories generated the highest product revenue among the analyzed categories.
+
+
+
+## 3.5 Customer Order Analysis
+
+
+
+- One-time customers: 93,099
+
+- Repeat customers: 2,997
+
+- Repeat purchase rate: 3.12%
+
+
+
+**Business Insight:**  
+
+The large proportion of one-time customers indicates an opportunity to investigate customer retention and repeat-purchase strategies.
+
+
+
+## 3.6 Customer Order Frequency
+
+
+
+The majority of customers placed only one order.
+
+
+
+- One-time customers: 96.88%
+
+- Occasional repeat customers: 2,948
+
+- Frequent customers: 38
+
+- Very frequent customers: 11
+
+
+
+**Business Insight:**  
+
+Customer order frequency is concentrated around single purchases, suggesting that customer engagement after the first purchase deserves further attention.
+
+
+
+## 3.7 Seller Performance
+
+
+
+- Total sellers analyzed: 3,095
+
+- Total product revenue: R$13,591,643.70
+
+- Average revenue per seller: R$4,391.48
+
+
+
+**Business Insight:**  
+
+Seller performance analysis helps identify revenue contribution differences and opportunities to evaluate seller-level performance.
+
+
+
+## 3.8 Top-Selling Products
+
+
+
+The highest-revenue product in the analysis:
+
+
+
+- Product ID: bb50f2e236e5eea0100680137654686
+
+- Product revenue: R$63,560.00
+
+- Items sold: 194
+
+- Orders: 186
+
+- Revenue share: 0.48%
+
+
+
+**Business Insight:**  
+
+Product-level analysis helps identify products contributing significantly to overall sales.
+
+
+
+## 3.9 Delivery Performance
+
+
+
+- Delivered orders with available delivery and estimated dates: 96,470
+
+- On-time deliveries: 88,644
+
+- Late deliveries: 7,826
+
+- Average delivery time: 12.50 days
+
+
+
+**Business Insight:**  
+
+Delivery performance is an important operational indicator. The analysis identifies both on-time and delayed deliveries and provides a basis for evaluating logistics performance.
+
+
+
+## 3.10 State Sales Analysis
+
+
+
+Top states by payment revenue:
+
+
+
+| State | Revenue |
+
+|---|---:|
+
+| SP | R$5,770,266.19 |
+
+| RJ | R$2,055,690.45 |
+
+| MG | R$1,819,277.61 |
+
+
+
+The highest average order value among the reported states was PB at R$266.60.
+
+
+
+**Business Insight:**  
+
+São Paulo generated the highest revenue, followed by Rio de Janeiro and Minas Gerais. State-level analysis helps identify major geographic markets.
+
+
+
+## 3.11 Customer Value Analysis
+
+
+
+Delivered-order customer value distribution:
+
+
+
+- High Value customers: 4,265
+
+- Medium Value customers: 45,846
+
+- Low Value customers: 43,246
+
+- Total customer revenue: R$15,422,461.77
+
+
+
+**Business Insight:**  
+
+Customer value segmentation helps distinguish customers based on their contribution to revenue and supports more focused customer analysis.
+
+
+
+## 3.12 Product Revenue Analysis
+
+
+
+The analysis evaluates product revenue using order-item data.
+
+
+
+The highest-revenue product identified was:
+
+
+
+- Product ID: bb50f2e236e5eea0100680137654686
+
+- Product revenue: R$63,560.00
+
+
+
+**Business Insight:**  
+
+Product revenue analysis helps identify high-performing products and supports product-level performance evaluation.
+
+
+
+---
+
+
+
+# 4. Advanced SQL Analysis Findings
+
+
+
+## 4.1 Customer Revenue Ranking
+
+
+
+Used RANK() and DENSE_RANK() to identify customers based on total payment spending.
+
+
+
+Top customer:
+
+
+
+- Customer ID: 0a0a92112bd4c708ca5fde585afaa872
+
+- Total spending: R$13,664.08
+
+
+
+**Insight:**  
+
+Customer ranking identifies the highest-spending customers and provides a basis for customer value analysis.
+
+
+
+## 4.2 Monthly Revenue Growth
+
+
+
+Used LAG() to compare monthly revenue with the previous available month.
+
+
+
+- Highest monthly revenue: November 2017
+
+- Revenue: R$1,194,882.80
+
+
+
+January 2017 showed an unusually high percentage growth because the preceding available month, December 2016, had very low revenue.
+
+
+
+**Insight:**  
+
+Revenue growth percentages should be interpreted alongside the underlying revenue amounts, especially when the previous period has a very small baseline.
+
+
+
+## 4.3 Product Category Ranking
+
+
+
+Analyzed 74 product categories.
+
+
+
+Top three categories:
+
+
+
+1. beleza_saude — R$1,233,131.72
+
+2. relogios_presentes — R$1,166,176.98
+
+3. cama_mesa_banho — R$1,023,434.76
+
+
+
+**Insight:**  
+
+Ranking categories by product revenue provides a clear comparison of category performance.
+
+
+
+## 4.4 Seller Revenue Ranking
+
+
+
+Applied ranking functions to compare seller revenue.
+
+
+
+**Insight:**  
+
+Seller ranking provides a structured view of revenue contribution and helps identify top-performing sellers.
+
+
+
+## 4.5 Running Monthly Revenue
+
+
+
+Used a cumulative SUM() window function.
+
+
+
+- Final cumulative revenue: R$16,008,872.12
+
+
+
+**Insight:**  
+
+Cumulative revenue demonstrates how total payment revenue accumulated over the analyzed period. The final value matches the overall revenue analysis.
+
+
+
+## 4.6 Moving Average Revenue
+
+
+
+Calculated a three-month moving average using window functions.
+
+
+
+**Insight:**  
+
+Moving averages help smooth short-term monthly fluctuations and make broader revenue trends easier to examine.
+
+
+
+## 4.7 Customer RFM Analysis
+
+
+
+Applied Recency, Frequency, and Monetary analysis.
+
+
+
+RFM dimensions:
+
+
+
+- Recency: Time since the customer's latest purchase
+
+- Frequency: Number of purchases
+
+- Monetary: Total payment value
+
+
+
+The analysis used NTILE(5) to assign scores across the three dimensions.
+
+
+
+**Insight:**  
+
+RFM analysis provides a structured approach to evaluating customer purchasing behavior and identifying valuable customer groups.
+
+
+
+## 4.8 RFM Score Distribution
+
+
+
+- Total customers analyzed: 96,096
+
+- Customers with an RFM score of 15: 405
+
+- Customers with an RFM score of 14: 500
+
+
+
+**Insight:**  
+
+The score distribution shows how customers are distributed across different RFM combinations and helps identify the relative size of high-scoring groups.
+
+
+
+## 4.9 Customer Retention Analysis
+
+
+
+- One-time customers: 93,099
+
+- Repeat customers: 2,997
+
+- Repeat purchase rate: 3.12%
+
+
+
+**Insight:**  
+
+The analysis confirms that repeat customers represent a relatively small proportion of the customer base.
+
+
+
+## 4.10 Customer Cohort Analysis
+
+
+
+Grouped customers by their first purchase month and analyzed their subsequent purchasing activity.
+
+
+
+**Insight:**  
+
+Cohort analysis makes it possible to compare customer activity over time based on the month of first purchase.
+
+
+
+## 4.11 Cohort Retention Rate
+
+
+
+Calculated monthly customer retention percentages for each acquisition cohort.
+
+
+
+Examples:
+
+
+
+- Cohort index 0 retention: 100%
+
+- January 2017 cohort: 764 customers; 3 active customers in month 1 (0.39%)
+
+- November 2017 cohort: 7,304 customers; 40 active customers in month 1 (0.55%)
+
+
+
+**Insight:**  
+
+The results show that relatively few customers from these cohorts returned in the following recorded month.
+
+
+
+## 4.12 Order Value Analysis
+
+
+
+- Total orders: 99,440
+
+- Average order value: R$160.99
+
+- Median order value: R$105.29
+
+- Minimum order value: R$0.00
+
+- Maximum order value: R$13,664.08
+
+
+
+Order value distribution:
+
+
+
+| Segment | Orders | Percentage |
+
+|---|---:|---:|
+
+| Low Value | 47,255 | 47.52% |
+
+| Medium Value | 47,889 | 48.16% |
+
+| High Value | 4,296 | 4.32% |
+
+
+
+**Insight:**  
+
+The average order value is higher than the median, indicating that some high-value orders increase the overall average.
+
+
+
+## 4.13 Payment Installment Analysis
+
+
+
+- One-installment orders: 48,268
+
+- Share of orders: 48.54%
+
+- Two-installment orders: 12,363
+
+- Share of orders: 12.43%
+
+- Three-installment orders: 10,429
+
+- Share of orders: 10.49%
+
+
+
+**Insight:**  
+
+Single-installment payments were the most common payment pattern in the dataset.
+
+
+
+## 4.14 Customer State Revenue Analysis
+
+
+
+Top states by payment revenue:
+
+
+
+| State | Customers | Orders | Revenue |
+
+|---|---:|---:|---:|
+
+| SP | 40,301 | 41,745 | R$5,998,226.96 |
+
+| RJ | 12,384 | 12,852 | R$2,144,379.69 |
+
+| MG | 11,259 | 11,635 | R$1,872,257.26 |
+
+
+
+**Insight:**  
+
+São Paulo leads in customer count, order volume, and payment revenue among the analyzed states.
+
+
+
+## 4.15 Product Price vs Freight Analysis
+
+
+
+Compared product prices and freight values across 74 product categories.
+
+
+
+Highest freight-to-price ratios included:
+
+
+
+- casa_conforto_2: 53.97%
+
+- flores: 44.04%
+
+- moveis_colchao_e_estofado: 36.58%
+
+
+
+**Insight:**  
+
+Freight represents a relatively high proportion of product price in some categories. This may affect the overall cost perceived by customers.
+
+
+
+## 4.16 Order Purchase Hour Analysis
+
+
+
+- Busiest purchase hour: 16:00
+
+- Orders at 16:00: 6,675
+
+- Share of orders: 6.71%
+
+- Lowest purchase hour: 05:00
+
+- Orders at 05:00: 188
+
+- Highest revenue hour: 14:00
+
+- Revenue at 14:00: R$1,109,777.98
+
+
+
+**Insight:**  
+
+Purchase activity varies by hour. The 16:00 period had the highest order volume, while 14:00 generated the highest revenue.
+
+
+
+## 4.17 Weekday Order Analysis
+
+
+
+- Busiest day: Monday
+
+- Monday orders: 16,196
+
+- Monday order share: 16.29%
+
+- Lowest order volume: Saturday
+
+- Saturday orders: 10,887
+
+- Highest average order value: Friday
+
+- Friday average order value: R$163.37
+
+
+
+**Insight:**  
+
+Order volume and average order value vary by weekday. Monday recorded the highest order volume, while Friday had the highest average order value.
+
+
+
+## 4.18 Monthly Customer Acquisition
+
+
+
+Used first-purchase dates to identify newly acquired customers by month.
+
+
+
+- Highest customer acquisition month: November 2017
+
+- New customers: 7,304
+
+- January 2018: 7,025 new customers
+
+- March 2018: 6,965 new customers
+
+
+
+**Insight:**  
+
+November 2017 recorded the highest monthly customer acquisition in the analyzed period.
+
+
+
+## 4.19 Customer Lifetime Value Analysis
+
+
+
+Ranked customers by lifetime payment value.
+
+
+
+Top customer:
+
+
+
+- Customer ID: 0a0a92112bd4c708ca5fde585afaa872
+
+- Orders: 1
+
+- Lifetime payment value: R$13,664.08
+
+
+
+**Insight:**  
+
+Lifetime value ranking identifies customers with the highest cumulative payment contribution.
+
+
+
+## 4.20 High-Value Customer Segmentation
+
+
+
+Customer segments were defined using lifetime payment value:
+
+
+
+- Low Value: Below R$100
+
+- Medium Value: R$100 to below R$500
+
+- High Value: R$500 or above
+
+
+
+| Segment | Customers | Revenue | Customer Share |
+
+|---|---:|---:|---:|
+
+| High Value | 4,489 | R$4,174,553.26 | 4.67% |
+
+| Medium Value | 47,216 | R$9,154,175.65 | 49.13% |
+
+| Low Value | 44,390 | R$2,680,143.21 | 46.19% |
+
+
+
+**Insight:**  
+
+High Value customers represent only 4.67% of customers but contribute 26.08% of total payment revenue.
+
+
+
+## 4.21 Customer Segment Order Behavior
+
+
+
+| Segment | Customers | Orders | Average Orders per Customer |
+
+|---|---:|---:|---:|
+
+| High Value | 4,489 | 5,054 | 1.13 |
+
+| Medium Value | 47,216 | 49,696 | 1.05 |
+
+| Low Value | 44,390 | 44,690 | 1.01 |
+
+
+
+**Insight:**  
+
+High Value customers have the highest average order frequency among the three segments.
+
+
+
+## 4.22 Customer Segment Revenue Contribution
+
+
+
+| Segment | Revenue | Revenue Share |
+
+|---|---:|---:|
+
+| High Value | R$4,174,553.26 | 26.08% |
+
+| Medium Value | R$9,154,175.65 | 57.18% |
+
+| Low Value | R$2,680,143.21 | 16.74% |
+
+
+
+**Insight:**  
+
+Medium Value customers generate the largest revenue contribution, while High Value customers generate a disproportionately large share relative to their customer count.
+
+
+
+## 4.23 Customer Segment Repeat Purchase Analysis
+
+
+
+| Segment | Repeat Customers | Repeat Purchase Rate |
+
+|---|---:|---:|
+
+| High Value | 398 | 8.87% |
+
+| Medium Value | 2,307 | 4.89% |
+
+| Low Value | 292 | 0.66% |
+
+
+
+**Insight:**  
+
+High Value customers have the highest repeat purchase rate, while Low Value customers have the lowest.
+
+
+
+## 4.24 Customer Segment Average Order Value
+
+
+
+| Segment | Average Order Value |
+
+|---|---:|
+
+| High Value | R$825.99 |
+
+| Medium Value | R$184.20 |
+
+| Low Value | R$59.97 |
+
+
+
+**Insight:**  
+
+High Value customers have a substantially higher average order value than the other segments.
+
+
+
+## 4.25 Customer Segment Monthly Revenue Trend
+
+
+
+Analyzed monthly revenue contribution from High, Medium, and Low Value customers.
+
+
+
+Example — November 2017:
+
+
+
+- High Value: R$302,919.00
+
+- Medium Value: R$686,750.20
+
+- Low Value: R$205,213.60
+
+
+
+**Insight:**  
+
+Monthly segmentation makes it possible to compare how each customer value group contributes to revenue over time.
+
+
+
+## 4.26 Customer Segment Monthly Revenue Growth
+
+
+
+Used LAG() partitioned by customer segment to compare revenue growth between available months.
+
+
+
+November 2017 growth:
+
+
+
+- High Value: 30.18%
+
+- Medium Value: 62.68%
+
+- Low Value: 64.38%
+
+
+
+December 2017 growth:
+
+
+
+- High Value: -37.03%
+
+- Medium Value: -21.94%
+
+- Low Value: -26.15%
+
+
+
+**Insight:**  
+
+Monthly revenue growth differs across customer segments. Comparing the segments helps identify which groups contribute most to monthly revenue changes.
+
+
+
+## 4.27 Customer Segment Order Frequency Distribution
+
+
+
+High Value customers:
+
+
+
+- 1 order: 4,091 customers (91.13%)
+
+- 2 orders: 305 customers (6.79%)
+
+- 3 orders: 61 customers (1.36%)
+
+- 4+ orders: 32 customers (0.71%)
+
+
+
+Medium Value customers:
+
+
+
+- 1 order: 44,909 customers (95.11%)
+
+- 2 orders: 2,155 customers (4.56%)
+
+
+
+Low Value customers:
+
+
+
+- 1 order: 44,098 customers (99.34%)
+
+
+
+**Insight:**  
+
+High Value customers have a greater representation in repeat-order groups than Medium and Low Value customers.
+
+
+
+## 4.28 Customer Segment Geographic Analysis
+
+
+
+Analyzed customer value segments across Brazilian states.
+
+
+
+São Paulo results:
+
+
+
+| Segment | Customers | Revenue |
+
+|---|---:|---:|
+
+| High Value | 1,540 | R$1,381,086.12 |
+
+| Medium Value | 17,926 | R$3,412,725.92 |
+
+| Low Value | 20,835 | R$1,204,414.92 |
+
+
+
+**Insight:**  
+
+São Paulo has the largest customer base and revenue across the analyzed segments.
+
+
+
+## 4.29 Customer Segment Payment Type Analysis
+
+
+
+Credit card revenue by customer segment:
+
+
+
+| Segment | Credit Card Revenue |
+
+|---|---:|
+
+| High Value | R$3,363,969.56 |
+
+| Medium Value | R$7,223,097.84 |
+
+| Low Value | R$1,955,016.79 |
+
+
+
+**Insight:**  
+
+Credit cards generate the highest payment revenue across all three customer value segments.
+
+
+
+## 4.30 Customer Segment Payment Preference
+
+
+
+Credit card revenue share within each customer segment:
+
+
+
+| Segment | Credit Card Share | Boleto Share |
+
+|---|---:|---:|
+
+| High Value | 80.58% | 16.37% |
+
+| Medium Value | 78.90% | 17.52% |
+
+| Low Value | 72.94% | 21.74% |
+
+
+
+**Insight:**  
+
+Credit cards are the dominant payment method by revenue in every customer segment. Boleto has a relatively higher revenue share among Low Value customers.
+
+
+
+---
+
+
+
+# 5. Key Business Insights
+
+
+
+The combined analysis highlights the following findings:
+
+
+
+1. Total payment revenue reached R$16,008,872.12.
+
+2. Credit cards were the leading payment method by revenue.
+
+3. November 2017 recorded the highest monthly revenue.
+
+4. São Paulo was the leading state by revenue.
+
+5. The beleza_saude category generated the highest product revenue.
+
+6. Repeat customers represented only 3.12% of the customer base in the retention analysis.
+
+7. High Value customers contributed 26.08% of revenue despite representing 4.67% of customers.
+
+8. High Value customers had the highest repeat purchase rate.
+
+9. Monday recorded the highest order volume.
+
+10. The 16:00 hour recorded the highest purchase volume.
+
+11. Single-installment payments were the most common installment pattern.
+
+12. Some product categories had relatively high freight-to-price ratios.
+
+
+
+# 6. SQL Concepts Applied
+
+
+
+The project demonstrates practical use of:
+
+
+
+- SELECT, WHERE, ORDER BY
+
+- GROUP BY and HAVING
+
+- INNER JOIN and LEFT JOIN
+
+- Common Table Expressions (CTEs)
+
+- Aggregate functions
+
+- CASE expressions
+
+- Subqueries
+
+- Window functions
+
+- ROW_NUMBER()
+
+- RANK() and DENSE_RANK()
+
+- LAG()
+
+- NTILE()
+
+- SUM() OVER()
+
+- AVG() OVER()
+
+- Conditional aggregation
+
+- Date and time functions
+
+- Customer segmentation
+
+- Cohort analysis
+
+- RFM analysis
+
+- Revenue growth calculations
+
+
+
+# 7. Methodology and Important Notes
+
+
+
+1. Customer-level analysis uses `customer_unique_id` to identify customers across multiple orders.
+
+2. Payment revenue is calculated from payment records and should not be confused with product item revenue.
+
+3. Product revenue analysis uses order-item price values; freight is analyzed separately.
+
+4. Customer value segments use lifetime payment value thresholds: below R$100, R$100 to below R$500, and R$500 or above.
+
+5. Some analyses use inner joins to focus on orders with payment records. Consequently, customer counts can vary slightly across analyses depending on the population and filtering criteria.
+
+6. Delivery analysis includes delivered orders with available delivery and estimated delivery dates.
+
+7. Monthly growth calculations using LAG() compare with the previous available month in the result set, which may not always be the immediately preceding calendar month.
+
+8. The final months of the dataset may be incomplete. Low revenue in those periods should not automatically be interpreted as a confirmed business decline.
+
+9. Hour and weekday analysis uses the timestamps recorded in the source dataset, not Pakistan local time.
+
+10. Percentages may differ slightly from 100% because of rounding.
+
+
+
+# 8. Project Results and Deliverables
+
+
+
+| Deliverable | Status |
+
+|---|---|
+
+| Database Setup | Completed |
+
+| Data Cleaning | Completed |
+
+| Analytical Views | 12 Created and Verified |
+
+| Business Analysis | 12 Scripts Executed and Verified |
+
+| Business Analysis Results | 12 CSV Files Exported |
+
+| Advanced Analysis | 30 Scripts Executed and Verified |
+
+| Advanced Analysis Results | 30 CSV Files Exported |
+
+| Results Documentation | In Progress |
+
+| Project Screenshots | Pending |
+
+| Power BI Dashboard | Pending |
+
+
+
+**Total exported result files: 42 CSV files.**
+
+
+
+# 9. Conclusion
+
+
+
+The Olist Brazilian E-Commerce SQL Analysis project demonstrates how SQL can be used to transform raw e-commerce data into meaningful business insights.
+
+
+
+Through 64 active SQL scripts, 12 analytical views, and 42 exported result files, the project examines revenue performance, customer behavior, customer retention, product categories, seller performance, geographic distribution, delivery performance, and payment preferences.
+
+
+
+The analysis highlights the importance of customer segmentation, repeat-purchase behavior, revenue contribution, and payment method preferences in understanding e-commerce performance.
+
+
+
+The completed SQL analysis and documented findings provide a foundation for the final Power BI dashboard.
+
+
+
+---
+
+
+
+**Project:** Olist Brazilian E-Commerce SQL Analysis  
+
+**Author:** Abdul Mueed  
+
+**LinkedIn:** https://www.linkedin.com/in/abdulmueed298  
+
+**Database:** MySQL 8.0
+
