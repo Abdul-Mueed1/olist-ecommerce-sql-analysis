@@ -1,0 +1,43 @@
+# Operating System Files
+.DS_Store
+Thumbs.db
+Desktop.ini
+
+# Editor and IDE Files
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Temporary and Backup Files
+*.tmp
+*.bak
+*.old
+*.log
+*.before_*
+
+# MySQL Export and Backup Files
+*.sql.bak
+*.dump
+*.ibd
+*.ibdata
+
+# Python Cache Files
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+
+# Environment and Secret Files
+.env
+.env.*
+!.env.example
+
+# Generated Project Outputs
+*.xlsx
+
+# Local dataset backup
+/dataset_backup/
+
+# SQL backup files
+*_backup.sql

@@ -1,0 +1,245 @@
+# Olist Brazilian E-Commerce SQL Analysis
+
+## Project Overview
+
+This project focuses on analyzing the Olist Brazilian E-Commerce Public Dataset using MySQL 8.0.
+
+The objective is to transform raw e-commerce transactional data into meaningful business insights through SQL-based data cleaning, analytical views, business analysis, and advanced analytics.
+
+The project explores customer purchasing behavior, revenue trends, product performance, seller performance, payment patterns, order activity, and delivery operations.
+
+## Business Objectives
+
+- Analyze overall order and revenue performance.
+- Identify top-performing product categories and sellers.
+- Understand customer purchasing behavior and lifetime value.
+- Examine payment methods and installment patterns.
+- Evaluate delivery performance and delivery delays.
+- Analyze monthly revenue and order trends.
+- Explore customer retention, RFM analysis, and segmentation.
+- Support data-driven business decisions through SQL reporting.
+
+## Dataset
+
+This project uses the **Olist Brazilian E-Commerce Public Dataset**.
+
+**Original Dataset Source:** [Olist Brazilian E-Commerce Public Dataset — Kaggle](https://www.kaggle.com/datasets/olistbr/brazilian-ecommerce)
+
+The dataset contains approximately 100,000 orders and related information about customers, products, sellers, payments, reviews, and deliveries.
+
+### Dataset Files
+
+The project uses nine CSV files:
+
+1. `olist_customers_dataset.csv`
+2. `olist_geolocation_dataset.csv`
+3. `olist_orders_dataset.csv`
+4. `olist_order_items_dataset.csv`
+5. `olist_order_payments_dataset.csv`
+6. `olist_order_reviews_dataset.csv`
+7. `olist_products_dataset.csv`
+8. `olist_sellers_dataset.csv`
+9. `product_category_name_translation.csv`
+
+The primary dataset files are stored in the `dataset/` directory.
+
+## Technology Stack
+
+- MySQL 8.0
+- MySQL Workbench
+- SQL
+- Common Table Expressions (CTEs)
+- Joins and Subqueries
+- Aggregate Functions
+- Window Functions
+- Views
+- Data Cleaning and Transformation
+- Analytical SQL Queries
+
+## Database Structure
+
+The project uses two MySQL databases:
+
+| Database | Purpose |
+|---|---|
+| `olist_ecommerce` | Stores the original source dataset tables |
+| `olist_analytics` | Contains cleaned views and analytical objects |
+
+The analytical database provides a structured layer for business reporting and advanced SQL analysis.
+
+## Project Structure
+
+```text
+olist-ecommerce-sql-analysis/
+│
+├── dataset/
+│   └── Nine source CSV files
+│
+├── archive (1)/
+│   └── Preserved dataset copies
+│
+├── sql/
+│   ├── 01_database_setup/
+│   ├── 02_data_cleaning/
+│   ├── 03_analytical_views/
+│   ├── 04_business_analysis/
+│   └── 05_advanced_analysis/
+│
+├── dashboard/
+├── docs/
+├── documentation/
+├── results/
+├── screenshots/
+│
+└── README.md
+```
+
+## SQL Analysis Phases
+
+The SQL project contains 64 active SQL scripts organized into five phases.
+
+| Phase | Description | Active Scripts |
+|---|---|---:|
+| 01 | Database Setup | 2 |
+| 02 | Data Cleaning | 8 |
+| 03 | Analytical Views | 12 |
+| 04 | Business Analysis | 12 |
+| 05 | Advanced Analysis | 30 |
+| **Total** | **Active SQL Scripts** | **64** |
+
+*The SQL directory also contains preserved backup files, which are excluded from the active script count.*
+
+## Phase Details
+
+### Phase 01 — Database Setup
+
+- Create the analytics database.
+- Inspect the source database schema.
+- Establish the database structure for analysis.
+
+### Phase 02 — Data Cleaning
+
+Create cleaned analytical views for:
+
+- Orders
+- Order Items
+- Payments
+- Customers
+- Sellers
+- Products
+- Reviews
+- Geolocation
+
+These views provide a consistent data layer for subsequent analysis.
+
+### Phase 03 — Analytical Views
+
+Twelve analytical views were created and individually verified.
+
+The views cover:
+
+1. Order Status Summary
+2. Monthly Order Trends
+3. Customer Order Summary
+4. Payment Type Summary
+5. Product Category Performance
+6. Review Score Summary
+7. Delivery Performance
+8. Seller Performance
+9. Monthly Revenue Trends
+10. State Sales Summary
+11. Customer Value Distribution
+12. Order Item Revenue Summary
+
+### Phase 04 — Business Analysis
+
+Contains 12 SQL scripts covering:
+
+- Revenue Overview
+- Revenue by Payment Type
+- Monthly Revenue Trends
+- Product Category Performance
+- Customer Analysis
+- Customer Order Frequency
+- Seller Performance
+- Order Status Analysis
+- Review Analysis
+- Delivery Performance
+- Delivery Delay Analysis
+- Business Performance Summary
+
+### Phase 05 — Advanced Analysis
+
+Contains 30 SQL scripts covering:
+
+- Customer Revenue Ranking
+- Monthly Revenue Growth
+- Product Category Ranking
+- Seller Revenue Ranking
+- Running Monthly Revenue
+- Moving Average Revenue
+- Customer RFM Analysis
+- RFM Score Distribution
+- Customer Retention Analysis
+- Customer Cohort Analysis
+- Cohort Retention Rate
+- Order Value Analysis
+- Payment Installment Analysis
+- Geographic Revenue Analysis
+- Product Price vs Freight Analysis
+- Purchase Hour and Weekday Analysis
+- Monthly Customer Acquisition
+- Customer Lifetime Value
+- High-Value Customer Segmentation
+- Customer Segment Behavior
+- Customer Segment Revenue Contribution
+- Repeat Purchase Analysis
+- Average Order Value by Customer Segment
+- Monthly Revenue Trends by Customer Segment
+- Customer Segment Revenue Growth
+- Order Frequency Distribution
+- Geographic Analysis by Customer Segment
+- Payment Type Analysis by Customer Segment
+- Customer Payment Preferences
+
+## Key Business Questions
+
+This project is designed to investigate questions such as:
+
+1. Which product categories generate the highest revenue?
+2. Which Brazilian states contribute the most to sales?
+3. How does monthly revenue change over time?
+4. Which payment methods are most commonly used?
+5. Which sellers generate the highest product revenue?
+6. How do customer segments differ in purchasing behavior?
+7. What proportion of customers fall into different lifetime value categories?
+8. How does delivery performance vary across months?
+9. What are the customer retention and repeat purchase patterns?
+10. Which customers contribute the most to business revenue?
+
+## Current Project Status
+
+| Component | Status |
+|---|---|
+| Database Setup | Completed |
+| Data Cleaning | 8 Cleaned Views Created |
+| Analytical Views | 12 Created and Verified |
+| Business Analysis | Scripts Prepared |
+| Advanced Analysis | Scripts Prepared |
+| Dashboard | Not Yet Completed |
+| Results Documentation | Pending |
+| Screenshots | Pending |
+
+**Verification Note:** All 12 analytical views in Phase 03 were successfully created, individually queried, and confirmed through a final database audit.
+
+## Author
+
+**Abdul Mueed**
+
+Data Analyst | SQL | Excel | Power BI | Python | Data Visualization
+
+[LinkedIn Profile](https://www.linkedin.com/in/abdulmueed298)
+
+---
+
+*This project is part of a practical SQL analytics portfolio based on the Olist Brazilian E-Commerce Public Dataset.*s
