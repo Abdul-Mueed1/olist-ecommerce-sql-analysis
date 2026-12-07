@@ -1,0 +1,5 @@
+customer_frequency_segment,total_customers,total_orders,average_orders_per_customer,customer_percentage
+"One-Time Customer",93099,93099,1.00,96.88
+"Occasional Repeat Customer",2948,6099,2.07,3.07
+"Frequent Customer",38,160,4.21,0.04
+"Very Frequent Customer",11,83,7.55,0.01

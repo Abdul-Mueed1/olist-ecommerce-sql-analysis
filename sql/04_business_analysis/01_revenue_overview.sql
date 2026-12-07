@@ -1,4 +1,4 @@
-﻿/*
+/*
 ===============================================================================
 PROJECT  : Olist Brazilian E-commerce SQL Analysis
 SCRIPT   : 01_revenue_overview.sql

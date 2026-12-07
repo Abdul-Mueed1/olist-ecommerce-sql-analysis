@@ -1,0 +1,3 @@
+customer_type,total_customers,total_orders,average_orders_per_customer
+"One-Time Customer",93099,93099,1.00
+"Repeat Customer",2997,6342,2.12
