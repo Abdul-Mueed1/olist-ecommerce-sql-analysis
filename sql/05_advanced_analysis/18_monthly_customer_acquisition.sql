@@ -37,14 +37,14 @@ new_customer_orders AS (
         c.customer_id,
         o.order_id,
         f.first_purchase_date,
-        p.order_payment_total
+        COALESCE(p.order_payment_total, 0) AS order_payment_total
     FROM customer_first_purchase f
     INNER JOIN vw_customers_clean c
         ON f.customer_unique_id = c.customer_unique_id
     INNER JOIN vw_orders_clean o
         ON c.customer_id = o.customer_id
        AND o.order_purchase_timestamp = f.first_purchase_date
-    INNER JOIN order_payment_totals p
+    LEFT JOIN order_payment_totals p
         ON o.order_id = p.order_id
 ),
 

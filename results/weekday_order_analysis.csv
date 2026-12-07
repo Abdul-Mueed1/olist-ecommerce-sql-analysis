@@ -1,0 +1,8 @@
+weekday_name,total_orders,total_payment_revenue,average_order_value,order_percentage,order_volume_rank
+Sunday,11960,1872456.36,156.56,12.03,6
+Monday,16196,2622457.97,161.92,16.29,1
+Tuesday,15963,2560743.03,160.42,16.05,2
+Wednesday,15552,2493114.66,160.31,15.64,3
+Thursday,14760,2384544.22,161.55,14.84,4
+Friday,14122,2307128.20,163.37,14.20,5
+Saturday,10887,1768427.68,162.43,10.95,7

@@ -50,7 +50,7 @@ monthly_segment_revenue AS (
         DATE_FORMAT(o.order_purchase_timestamp, '%Y-%m') AS revenue_month,
         s.customer_segment,
         COUNT(DISTINCT o.order_id) AS total_orders,
-        COUNT(DISTINCT o.customer_id) AS customer_records,
+        COUNT(DISTINCT c.customer_unique_id) AS total_customers,
         SUM(p.order_payment_total) AS total_payment_value
     FROM vw_orders_clean o
     INNER JOIN vw_customers_clean c
@@ -69,7 +69,7 @@ SELECT
     revenue_month,
     customer_segment,
     total_orders,
-    customer_records,
+    total_customers,
     ROUND(total_payment_value, 2) AS total_payment_value
 FROM monthly_segment_revenue
 ORDER BY

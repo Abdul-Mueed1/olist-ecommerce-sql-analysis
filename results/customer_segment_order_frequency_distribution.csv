@@ -1,0 +1,13 @@
+customer_segment,order_frequency_group,total_customers,segment_customer_percentage,total_orders,average_orders_per_customer
+"High Value","1 Order",4091,91.13,4091,1.00
+"High Value","2 Orders",305,6.79,610,2.00
+"High Value","3 Orders",61,1.36,183,3.00
+"High Value","4+ Orders",32,0.71,170,5.31
+"Medium Value","1 Order",44909,95.11,44909,1.00
+"Medium Value","2 Orders",2155,4.56,4310,2.00
+"Medium Value","3 Orders",136,0.29,408,3.00
+"Medium Value","4+ Orders",16,0.03,69,4.31
+"Low Value","1 Order",44098,99.34,44098,1.00
+"Low Value","2 Orders",285,0.64,570,2.00
+"Low Value","3 Orders",6,0.01,18,3.00
+"Low Value","4+ Orders",1,0.00,4,4.00

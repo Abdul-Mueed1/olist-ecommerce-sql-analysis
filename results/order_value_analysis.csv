@@ -1,0 +1,5 @@
+analysis_type,total_orders,average_order_value,minimum_order_value,maximum_order_value,median_order_value,order_category,category_orders,category_percentage
+"Order Value Distribution",NULL,NULL,NULL,NULL,NULL,"High Value",4296,4.32
+"Order Value Distribution",NULL,NULL,NULL,NULL,NULL,"Low Value",47255,47.52
+"Order Value Distribution",NULL,NULL,NULL,NULL,NULL,"Medium Value",47889,48.16
+"Overall Order Summary",99440,160.99,0.00,13664.08,105.29,NULL,NULL,NULL

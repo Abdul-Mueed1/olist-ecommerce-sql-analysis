@@ -1,0 +1,4 @@
+customer_segment,total_customers,total_orders,average_orders_per_customer,total_payment_value,average_payment_per_order,average_lifetime_customer_value
+"High Value",4489,5054,1.13,4174553.26,825.99,929.95
+"Medium Value",47216,49696,1.05,9154175.65,184.20,193.88
+"Low Value",44390,44690,1.01,2680143.21,59.97,60.38

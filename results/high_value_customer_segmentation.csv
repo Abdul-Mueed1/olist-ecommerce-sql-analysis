@@ -1,0 +1,4 @@
+customer_segment,total_customers,total_orders,total_payment_value,average_customer_value,customer_percentage
+"High Value",4489,5054,4174553.26,929.95,4.67
+"Medium Value",47216,49696,9154175.65,193.88,49.13
+"Low Value",44390,44690,2680143.21,60.38,46.19

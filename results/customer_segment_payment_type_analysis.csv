@@ -1,0 +1,14 @@
+customer_segment,payment_type,total_customers,total_orders,total_payment_records,total_payment_value,average_payment_per_order
+"High Value",credit_card,3707,4117,4169,3363969.56,817.09
+"High Value",boleto,736,834,834,683305.39,819.31
+"High Value",voucher,139,146,277,73851.10,505.83
+"High Value",debit_card,50,51,51,53427.21,1047.59
+"Medium Value",credit_card,37691,39503,39657,7223097.84,182.85
+"Medium Value",boleto,8611,8955,8955,1603456.32,179.06
+"Medium Value",voucher,1638,1714,2562,209736.57,122.37
+"Medium Value",debit_card,647,656,656,117884.92,179.70
+"Low Value",credit_card,32694,32885,32969,1955016.79,59.45
+"Low Value",boleto,9943,9995,9995,582599.56,58.29
+"Low Value",voucher,1983,2006,2936,95849.20,47.78
+"Low Value",debit_card,816,821,822,46677.66,56.85
+"Low Value",not_defined,3,3,3,0.00,0.00

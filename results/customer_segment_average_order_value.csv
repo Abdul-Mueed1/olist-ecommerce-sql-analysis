@@ -1,0 +1,4 @@
+customer_segment,total_customers,total_orders,total_payment_value,average_order_value,minimum_order_value,maximum_order_value
+"High Value",4489,5054,4174553.26,825.99,21.77,13664.08
+"Medium Value",47216,49696,9154175.65,184.20,11.56,499.69
+"Low Value",44390,44690,2680143.21,59.97,0.00,99.99

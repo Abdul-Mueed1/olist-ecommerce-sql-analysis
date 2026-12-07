@@ -1,0 +1,4 @@
+customer_segment,total_customers,repeat_customers,one_time_customers,repeat_customer_percentage,total_orders,average_orders_per_customer
+"High Value",4489,398,4091,8.87,5054,1.13
+"Medium Value",47216,2307,44909,4.89,49696,1.05
+"Low Value",44390,292,44098,0.66,44690,1.01
