@@ -75,8 +75,8 @@ olist-ecommerce-sql-analysis/
 ├── dataset/
 │   └── Nine source CSV files
 │
-├── archive (1)/
-│   └── Preserved dataset copies
+├── dataset_backup/
+│   └── Preserved copies of the original dataset files
 │
 ├── sql/
 │   ├── 01_database_setup/
@@ -87,10 +87,13 @@ olist-ecommerce-sql-analysis/
 │
 ├── dashboard/
 ├── docs/
+│   └── data_dictionary.md
 ├── documentation/
 ├── results/
+│   └── Business analysis CSV exports
 ├── screenshots/
 │
+├── .gitignore
 └── README.md
 ```
 
@@ -119,7 +122,7 @@ The SQL project contains 64 active SQL scripts organized into five phases.
 
 ### Phase 02 — Data Cleaning
 
-Create cleaned analytical views for:
+Create eight cleaned analytical views for:
 
 - Orders
 - Order Items
@@ -153,24 +156,28 @@ The views cover:
 
 ### Phase 04 — Business Analysis
 
-Contains 12 SQL scripts covering:
+Twelve business analysis SQL scripts were executed and their results reviewed.
 
-- Revenue Overview
-- Revenue by Payment Type
-- Monthly Revenue Trends
-- Product Category Performance
-- Customer Analysis
-- Customer Order Frequency
-- Seller Performance
-- Order Status Analysis
-- Review Analysis
-- Delivery Performance
-- Delivery Delay Analysis
-- Business Performance Summary
+The analysis covers:
+
+1. Revenue Overview
+2. Revenue by Payment Type
+3. Monthly Revenue Trends
+4. Product Category Performance
+5. Customer Order Analysis
+6. Customer Order Frequency
+7. Seller Performance
+8. Top-Selling Products
+9. Delivery Performance Analysis
+10. State Sales Analysis
+11. Customer Value Analysis
+12. Product Revenue Analysis
+
+All twelve result sets were exported as CSV files and uploaded to the `results/` directory.
 
 ### Phase 05 — Advanced Analysis
 
-Contains 30 SQL scripts covering:
+Contains 30 prepared SQL scripts covering advanced analytical topics, including:
 
 - Customer Revenue Ranking
 - Monthly Revenue Growth
@@ -202,6 +209,8 @@ Contains 30 SQL scripts covering:
 - Payment Type Analysis by Customer Segment
 - Customer Payment Preferences
 
+*Advanced analysis scripts are prepared. Execution and verification are pending.*
+
 ## Key Business Questions
 
 This project is designed to investigate questions such as:
@@ -224,13 +233,20 @@ This project is designed to investigate questions such as:
 | Database Setup | Completed |
 | Data Cleaning | 8 Cleaned Views Created |
 | Analytical Views | 12 Created and Verified |
-| Business Analysis | Scripts Prepared |
-| Advanced Analysis | Scripts Prepared |
+| Business Analysis | 12 SQL Scripts Executed and Verified |
+| Business Analysis Results | 12 CSV Files Exported and Uploaded |
+| Advanced Analysis | 30 SQL Scripts Prepared |
 | Dashboard | Not Yet Completed |
 | Results Documentation | Pending |
 | Screenshots | Pending |
 
-**Verification Note:** All 12 analytical views in Phase 03 were successfully created, individually queried, and confirmed through a final database audit.
+### Verification Notes
+
+- All 12 analytical views in Phase 03 were successfully created, individually queried, and confirmed through a final database audit.
+- All 12 business analysis SQL scripts in Phase 04 were executed and their results reviewed.
+- All 12 business analysis result sets were exported as CSV files and uploaded to the GitHub repository.
+- Business analysis results are available in the `results/` directory.
+- Advanced analysis scripts are prepared; execution and verification are pending.
 
 ## Author
 
@@ -242,4 +258,4 @@ Data Analyst | SQL | Excel | Power BI | Python | Data Visualization
 
 ---
 
-*This project is part of a practical SQL analytics portfolio based on the Olist Brazilian E-Commerce Public Dataset.*s
+*This project is part of a practical SQL analytics portfolio based on the Olist Brazilian E-Commerce Public Dataset.*
