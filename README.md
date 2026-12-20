@@ -82,7 +82,6 @@ olist-ecommerce-sql-analysis/
 │   ├── 04_business_analysis/
 │   └── 05_advanced_analysis/
 │
-├── dashboard/
 ├── docs/
 │   └── data_dictionary.md
 ├── documentation/
@@ -96,18 +95,27 @@ olist-ecommerce-sql-analysis/
 
 ## SQL Analysis Phases
 
-The SQL project contains 64 active SQL scripts organized into five phases.
+The repository contains 70 tracked SQL scripts: 64 core scripts organized into five phases and six additional Business Analysis scripts.
 
-| Phase | Description | Active Scripts |
+| Phase | Description | Core Scripts |
 |---|---|---:|
 | 01 | Database Setup | 2 |
 | 02 | Data Cleaning | 8 |
 | 03 | Analytical Views | 12 |
 | 04 | Business Analysis | 12 |
 | 05 | Advanced Analysis | 30 |
-| **Total** | **Active SQL Scripts** | **64** |
+| **Total** | **Core SQL Scripts** | **64** |
 
-*The SQL directory also contains one preserved backup script and six additional legacy/alternative Business Analysis scripts. These seven files are excluded from the active script count and have been retained for reference.*
+The repository also includes six additional tracked Business Analysis scripts:
+
+- `05_customer_analysis.sql`
+- `08_order_status_analysis.sql`
+- `09_review_analysis.sql`
+- `10_delivery_performance.sql`
+- `11_delivery_delay_analysis.sql`
+- `12_business_performance_summary.sql`
+
+These additional files are listed separately and are not included in the 64-script core count.
 
 ## Phase Details
 
@@ -204,7 +212,7 @@ Contains 30 executed and verified SQL scripts covering advanced analytical topic
 - Order Frequency Distribution
 - Geographic Analysis by Customer Segment
 - Payment Type Analysis by Customer Segment
-- Customer Payment Preferences
+- Customer Segment Payment Revenue Share
 
 *All 30 advanced analysis SQL scripts were executed, reviewed, and verified. All 30 CSV result files were exported and uploaded to GitHub.*
 
@@ -232,6 +240,8 @@ This project is designed to investigate questions such as:
 | Analytical Views | 12 Created and Verified |
 | Business Analysis | 12 SQL Scripts Executed and Verified |
 | Business Analysis Results | 12 CSV Files Exported and Uploaded |
+| Additional Business Analysis | 6 Tracked SQL Scripts (Listed Separately) |
+| Total Tracked SQL Scripts | 70 (64 Core + 6 Additional) |
 | Advanced Analysis | 30 SQL Scripts Executed and Verified |
 | Advanced Analysis Results | 30 CSV Files Exported and Uploaded |
 | Dashboard | Pending |
