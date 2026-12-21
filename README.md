@@ -8,6 +8,12 @@ The objective is to transform raw e-commerce transactional data into meaningful 
 
 The project explores customer purchasing behavior, revenue trends, product performance, seller performance, payment patterns, order activity, and delivery operations.
 
+## Project Navigation
+
+- [Data Dictionary](docs/data_dictionary.md)
+- [Business Analysis Findings](documentation/business_analysis_findings.md)
+- [Project Screenshots](screenshots/)
+
 ## Business Objectives
 
 - Analyze overall order and revenue performance.
@@ -84,10 +90,24 @@ olist-ecommerce-sql-analysis/
 │
 ├── docs/
 │   └── data_dictionary.md
+│
 ├── documentation/
+│   └── business_analysis_findings.md
+│
 ├── results/
 │   └── Business and advanced analysis CSV exports (42 files)
+│
 ├── screenshots/
+│   ├── 01_analytical_views.png
+│   ├── 02_raw_database_tables.png
+│   ├── 03_cleaned_and_analytical_views.png
+│   ├── 04_cleaned_customers_data.png
+│   ├── 05_cleaned_orders_data.png
+│   ├── 06_cleaned_products_data.png
+│   ├── 07_monthly_revenue_analysis.png
+│   ├── 08_customer_value_distribution.png
+│   ├── 09_customer_value_segments.png
+│   └── 10_customer_segment_payment_preference.png
 │
 ├── .gitignore
 └── README.md
