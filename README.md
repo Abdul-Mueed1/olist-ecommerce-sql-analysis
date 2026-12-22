@@ -10,6 +10,7 @@ The project explores customer purchasing behavior, revenue trends, product perfo
 
 ## Project Navigation
 
+- [Power BI Dashboard](dashboard/Olist_Ecommerce_Dashboard.pbix)
 - [Data Dictionary](docs/data_dictionary.md)
 - [Business Analysis Findings](documentation/business_analysis_findings.md)
 - [Project Screenshots](screenshots/)
@@ -53,6 +54,7 @@ The primary dataset files are stored in the `dataset/` directory.
 
 - MySQL 8.0
 - MySQL Workbench
+- Power BI
 - SQL
 - Common Table Expressions (CTEs)
 - Joins and Subqueries
@@ -80,6 +82,9 @@ olist-ecommerce-sql-analysis/
 │
 ├── dataset/
 │   └── Nine source CSV files
+│
+├── dashboard/
+│   └── Olist_Ecommerce_Dashboard.pbix
 │
 ├── sql/
 │   ├── 01_database_setup/
@@ -264,7 +269,7 @@ This project is designed to investigate questions such as:
 | Total Tracked SQL Scripts | 70 (64 Core + 6 Additional) |
 | Advanced Analysis | 30 SQL Scripts Executed and Verified |
 | Advanced Analysis Results | 30 CSV Files Exported and Uploaded |
-| Dashboard | Pending |
+| Dashboard | Power BI dashboard created (3 pages) and uploaded; final data-scope reconciliation pending |
 | Results Documentation | Completed |
 | Screenshots | 10 Captured and Uploaded to GitHub |
 
@@ -274,6 +279,7 @@ This project is designed to investigate questions such as:
 - All 12 business analysis SQL scripts in Phase 04 were executed and their results reviewed.
 - All 12 business analysis result sets were exported as CSV files and uploaded to the GitHub repository.
 - Business and advanced analysis results (42 CSV files) are available in the `results/` directory.
+- The three-page Power BI dashboard is stored in the `dashboard/` directory. Final product-category data-scope reconciliation remains pending.
 - All 30 advanced analysis SQL scripts were executed, reviewed, and verified. All 30 CSV result files were exported and uploaded to GitHub.
 
 ## Author
