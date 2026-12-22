@@ -16,8 +16,23 @@ SELECT
     TRIM(review_id) AS review_id,
     TRIM(order_id) AS order_id,
     review_score,
-    NULLIF(TRIM(review_comment_title), '') AS review_comment_title,
-    NULLIF(TRIM(review_comment_message), '') AS review_comment_message,
+    NULLIF(
+        REGEXP_REPLACE(
+            CONVERT(review_comment_title USING utf8mb4),
+            '^[[:space:]]+|[[:space:]]+$',
+            ''
+        ),
+        ''
+    ) AS review_comment_title,
+
+    NULLIF(
+        REGEXP_REPLACE(
+            CONVERT(review_comment_message USING utf8mb4),
+            '^[[:space:]]+|[[:space:]]+$',
+            ''
+        ),
+        ''
+    ) AS review_comment_message,
 
     STR_TO_DATE(
         NULLIF(TRIM(review_creation_date), ''),
