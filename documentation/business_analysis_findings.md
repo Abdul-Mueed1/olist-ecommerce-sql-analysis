@@ -252,7 +252,7 @@ Seller performance analysis helps identify revenue contribution differences and 
 
 ### 3.8 Top-Selling Products
 
-
+**Scope:** This top-20 ranking uses cleaned order-item records across all available order statuses; no order-status filter is applied. Products are ranked by item quantity sold, not by revenue.
 
 The top-selling product by quantity in the analysis:
 
@@ -298,7 +298,7 @@ Delivery performance is an important operational indicator. The analysis identif
 
 ### 3.10 State Sales Analysis
 
-
+**Scope:** This analysis includes delivered orders only. Revenue is based on payment records associated with delivered orders; records with a null customer state are excluded.
 
 Top states by payment revenue:
 
@@ -356,7 +356,7 @@ Customer value segmentation helps distinguish customers based on their contribut
 
 
 
-The analysis evaluates product revenue using order-item data from delivered orders only.
+The analysis evaluates product revenue using order-item data from delivered orders only. The exported ranking contains only the top 20 products by product revenue; revenue is based on item prices and excludes freight charges.
 
 
 
@@ -386,7 +386,7 @@ Product revenue analysis helps identify high-performing products and supports pr
 
 ### 4.1 Customer Revenue Ranking
 
-Customer spending is calculated from payment records across all available order statuses.
+Customer spending is calculated from payment records across all available order statuses. The exported ranking contains only the top 20 customers by total spending.
 
 
 
@@ -466,7 +466,7 @@ Ranking categories by product revenue provides a clear comparison of category pe
 
 ### 4.4 Seller Revenue Ranking
 
-Seller revenue rankings are calculated from cleaned order-item records across all available order statuses.
+Seller revenue rankings are calculated from cleaned order-item records across all available order statuses. The exported ranking contains only the top 20 sellers by revenue.
 
 
 
@@ -538,7 +538,7 @@ RFM dimensions:
 
 
 
-The analysis used NTILE(5) to assign scores across the three dimensions.
+The analysis used NTILE(5) to assign scores across the three dimensions. The exported customer-level ranking contains only the top 20 records and does not represent the complete RFM population.
 
 
 
@@ -698,7 +698,7 @@ Single-installment payments were the most common payment pattern in the dataset.
 
 
 
-The analysis includes orders across all available order statuses and excludes records with a null customer state.
+The analysis includes orders across all available order statuses and excludes records with a null customer state. Unlike Section 3.10, this report is not limited to delivered orders, so its state-level revenue totals are not directly comparable with the delivered-order results.
 
 Top states by payment revenue:
 
@@ -829,6 +829,8 @@ Used first-purchase dates to identify newly acquired customers by month.
 
 Customer acquisition is based on each customer's first recorded purchase month. Orders across all available statuses are included, and orders without recorded payment data are assigned a payment value of zero.
 
+The export contains 96,374 first-purchase orders for 96,096 new customers. The difference of 278 orders occurs because multiple orders can share a customer’s earliest purchase timestamp; these additional orders do not represent additional customers.
+
 **Insight:**  
 
 November 2017 recorded the highest monthly customer acquisition in the analyzed period.
@@ -855,7 +857,7 @@ Top customer:
 
 
 
-Lifetime payment value and order counts are calculated from recorded payment data across all available order statuses. Customers without a valid unique customer ID or recorded payment data are excluded.
+Lifetime payment value and order counts are calculated from recorded payment data across all available order statuses. Customers without a valid unique customer ID or recorded payment data are excluded. The exported ranking contains only the top 20 customers and does not represent the complete customer population.
 
 **Insight:**  
 
