@@ -146,7 +146,7 @@ Contains customer feedback and review information about orders.
 
 |---|---|
 
-| `review_id` | Unique identifier of the review. |
+| `review_id` | Review identifier assigned to a review record; repeated identifiers occur in the source dataset. |
 
 | `order_id` | Identifier of the reviewed order. |
 
@@ -182,7 +182,7 @@ Contains order-level information, order statuses, and important timestamps.
 
 | `customer_id` | Identifier of the customer record associated with the order. |
 
-| `order_status` | Current or recorded status of the order. |
+| `order_status` | Recorded status of the order in the dataset (e.g., delivered, shipped, canceled, or unavailable). |
 
 | `order_purchase_timestamp` | Timestamp when the order was placed. |
 
@@ -271,6 +271,8 @@ Contains seller identification and location information.
 
 
 Maps original Portuguese product category names to English translations.
+
+**Coverage note:** The translation file contains 71 unique category mappings. Two non-null product categories in the products dataset (`pc_gamer` and `portateis_cozinha_e_preparadores_de_alimentos`) have no corresponding English translation. Some products also have a null category.
 
 
 
