@@ -283,7 +283,7 @@ This project is designed to investigate questions such as:
 | Total Tracked SQL Scripts | 70 (64 Core + 6 Additional) |
 | Advanced Analysis | 30 SQL Scripts Executed and Verified |
 | Advanced Analysis Results | 30 CSV Files Exported and Uploaded |
-| Dashboard | Power BI dashboard created (3 pages) and uploaded; category and seller metric scopes reconciled and documented |
+| Dashboard | Three Pages Developed, Verified, and Published on GitHub |
 | Results Documentation | Completed |
 | Screenshots | 13 Captured and Uploaded to GitHub |
 
