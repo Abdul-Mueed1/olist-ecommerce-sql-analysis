@@ -41,3 +41,6 @@ venv/
 
 # SQL backup files
 *_backup.sql
+
+# Local audit backup files
+*.audit-backup-*
