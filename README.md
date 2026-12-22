@@ -276,7 +276,7 @@ This project is designed to investigate questions such as:
 |---|---|
 | Database Setup | Completed |
 | Data Cleaning | 8 Cleaned Views Created and Verified |
-| Analytical Views | 12 Created and Verified |
+| Analytical Views | 12 Analytical Views Created and Validated |
 | Business Analysis | 12 SQL Scripts Executed and Verified |
 | Business Analysis Results | 12 CSV Files Exported and Uploaded |
 | Additional Business Analysis | 6 Tracked SQL Scripts (Listed Separately) |
@@ -285,7 +285,7 @@ This project is designed to investigate questions such as:
 | Advanced Analysis Results | 30 CSV Files Exported and Uploaded |
 | Dashboard | Three Pages Developed, Verified, and Published on GitHub |
 | Results Documentation | Completed |
-| Screenshots | 13 Captured and Uploaded to GitHub |
+| Screenshots | 13 Screenshots Captured and Published on GitHub |
 
 ### Verification Notes
 
