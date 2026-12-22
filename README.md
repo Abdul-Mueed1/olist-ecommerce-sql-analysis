@@ -112,11 +112,25 @@ olist-ecommerce-sql-analysis/
 │   ├── 07_monthly_revenue_analysis.png
 │   ├── 08_customer_order_summary.png
 │   ├── 09_customer_value_segments.png
-│   └── 10_customer_segment_payment_preference.png
+│   ├── 10_customer_segment_payment_preference.png
+│   ├── 11_powerbi_executive_overview.png
+│   ├── 12_powerbi_customer_insights.png
+│   └── 13_powerbi_product_operations.png
 │
 ├── .gitignore
 └── README.md
 ```
+
+## Power BI Dashboard Preview
+
+### Executive Overview
+![Power BI Executive Overview](screenshots/11_powerbi_executive_overview.png)
+
+### Customer Insights
+![Power BI Customer Insights](screenshots/12_powerbi_customer_insights.png)
+
+### Product & Operations
+![Power BI Product and Operations](screenshots/13_powerbi_product_operations.png)
 
 ## SQL Analysis Phases
 
@@ -271,7 +285,7 @@ This project is designed to investigate questions such as:
 | Advanced Analysis Results | 30 CSV Files Exported and Uploaded |
 | Dashboard | Power BI dashboard created (3 pages) and uploaded; category and seller metric scopes reconciled and documented |
 | Results Documentation | Completed |
-| Screenshots | 10 Captured and Uploaded to GitHub |
+| Screenshots | 13 Captured and Uploaded to GitHub |
 
 ### Verification Notes
 
