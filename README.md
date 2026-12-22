@@ -269,7 +269,7 @@ This project is designed to investigate questions such as:
 | Total Tracked SQL Scripts | 70 (64 Core + 6 Additional) |
 | Advanced Analysis | 30 SQL Scripts Executed and Verified |
 | Advanced Analysis Results | 30 CSV Files Exported and Uploaded |
-| Dashboard | Power BI dashboard created (3 pages) and uploaded; final data-scope reconciliation pending |
+| Dashboard | Power BI dashboard created (3 pages) and uploaded; category and seller metric scopes reconciled and documented |
 | Results Documentation | Completed |
 | Screenshots | 10 Captured and Uploaded to GitHub |
 
@@ -279,7 +279,7 @@ This project is designed to investigate questions such as:
 - All 12 business analysis SQL scripts in Phase 04 were executed and their results reviewed.
 - All 12 business analysis result sets were exported as CSV files and uploaded to the GitHub repository.
 - Business and advanced analysis results (42 CSV files) are available in the `results/` directory.
-- The three-page Power BI dashboard is stored in the `dashboard/` directory. Final product-category data-scope reconciliation remains pending.
+- The three-page Power BI dashboard is stored in the `dashboard/` directory. Product-category visuals use delivered orders only (74 categories, 110,197 items, R$ 13,221,498.11), while seller KPIs use all order statuses (3,095 sellers, 112,650 items, R$ 13,591,643.70). These metrics have different scopes and should be interpreted separately.
 - All 30 advanced analysis SQL scripts were executed, reviewed, and verified. All 30 CSV result files were exported and uploaded to GitHub.
 
 ## Author

@@ -242,6 +242,8 @@ Seller performance metrics are calculated from cleaned order-item records across
 
 - Average revenue per seller: R$4,391.48
 
+**Dashboard Scope Note:** Seller KPIs include cleaned order-item records across all available order statuses. Product-category dashboard visuals and Business Analysis category exports include delivered orders only (74 categories, 110,197 items, R$13,221,498.11). Therefore, the broader seller totals (112,650 items, R$13,591,643.70) are not expected to match the delivered-only category totals.
+
 
 
 **Business Insight:**  
@@ -1304,7 +1306,7 @@ The project demonstrates practical use of:
 | Advanced Analysis Results | 30 CSV Files Exported and Uploaded |
 | Results Documentation | Completed |
 | Project Screenshots | 10 Captured and Uploaded to GitHub |
-| Power BI Dashboard | Pending |
+| Power BI Dashboard | Completed — 3-page dashboard created and uploaded |
 
 
 
