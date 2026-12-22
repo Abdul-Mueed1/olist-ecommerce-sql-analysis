@@ -105,7 +105,7 @@ olist-ecommerce-sql-analysis/
 │   ├── 05_cleaned_orders_data.png
 │   ├── 06_cleaned_products_data.png
 │   ├── 07_monthly_revenue_analysis.png
-│   ├── 08_customer_value_distribution.png
+│   ├── 08_customer_order_summary.png
 │   ├── 09_customer_value_segments.png
 │   └── 10_customer_segment_payment_preference.png
 │
